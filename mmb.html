@@ -1,0 +1,221 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Booking Portal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#007bff;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#0056b3;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.container{
+    width:90%;
+    margin:30px auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:350px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    text-align:center;
+    color:#007bff;
+    margin-bottom:15px;
+}
+
+input,
+select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#218838;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Online Booking Portal</h1>
+    <p>Movie Tickets | Medical Appointments | Bus Tickets</p>
+</header>
+
+<nav>
+    <a href="#movie">Movie Booking</a>
+    <a href="#medical">Medical Appointment</a>
+    <a href="#bus">Bus Ticket</a>
+</nav>
+
+<div class="container">
+
+    <!-- Movie Booking -->
+    <div class="card" id="movie">
+        <h2>🎬 Movie Booking</h2>
+
+        <form>
+            <input type="text" placeholder="Movie Name" required>
+
+            <select required>
+                <option value="">Select Movie Language</option>
+                <option>Tamil</option>
+                <option>English</option>
+                <option>Hindi</option>
+            </select>
+
+            <select required>
+                <option value="">Select Theatre</option>
+                <option>PVR</option>
+                <option>INOX</option>
+                <option>AGS</option>
+            </select>
+
+            <input type="date" required>
+
+            <input type="number" placeholder="Number of Tickets" required>
+
+            <button type="button" onclick="bookMovie()">
+                Book Movie Ticket
+            </button>
+        </form>
+    </div>
+
+    <!-- Medical Appointment -->
+    <div class="card" id="medical">
+        <h2>🏥 Medical Appointment</h2>
+
+        <form>
+            <input type="text" placeholder="Patient Name" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <select required>
+                <option value="">Select Department</option>
+                <option>General Physician</option>
+                <option>Dentist</option>
+                <option>Cardiologist</option>
+                <option>Dermatologist</option>
+            </select>
+
+            <input type="date" required>
+
+            <button type="button" onclick="bookMedical()">
+                Book Appointment
+            </button>
+        </form>
+    </div>
+
+    <!-- Bus Ticket -->
+    <div class="card" id="bus">
+        <h2>🚌 Bus Ticket Booking</h2>
+
+        <form>
+            <input type="text" placeholder="From City" required>
+
+            <input type="text" placeholder="To City" required>
+
+            <select required>
+                <option value="">Bus Type</option>
+                <option>AC Sleeper</option>
+                <option>AC Seater</option>
+                <option>Non-AC Sleeper</option>
+            </select>
+
+            <input type="date" required>
+
+            <input type="number" placeholder="Passengers" required>
+
+            <button type="button" onclick="bookBus()">
+                Book Bus Ticket
+            </button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Online Booking Portal | All Rights Reserved</p>
+</footer>
+
+<script>
+function bookMovie(){
+    alert("🎬 Your Movie Ticket has been Booked Successfully!");
+}
+
+function bookMedical(){
+    alert("🏥 Your Medical Appointment has been Booked Successfully!");
+}
+
+function bookBus(){
+    alert("🚌 Your Bus Ticket has been Booked Successfully!");
+}
+</script>
+
+</body>
+</html>
+```
